@@ -1,82 +1,72 @@
-# PAI-SG Foundation | Physical AI Spider Grid
+# Statera Foundation
 
-**Foundational principles, governance, and long-term direction for the Physical AI Spider Grid.**
+**Principles, Mission, and Governance for the Statera Working Groups**
 
-[한국어 소개](#한국어-korean) · [Working Groups](#working-groups) · [Contact](#contact)
+[English](#english) | [한국어](#한국어)
 
 ## English
 
-### About PAI-SG Foundation
+### About Statera Foundation
 
-PAI-SG Foundation is the foundational working group of the **Physical AI Spider Grid (PAI-SG)**. It articulates the project's purpose, guiding principles, governance approach, and long-term direction. Its role is to establish a coherent basis for collaboration across knowledge, software implementation, research, standards, and community participation.
+Statera Foundation defines and maintains the mission, founding principles, identity, and long-term governance direction of the Statera Working Groups. It provides a common institutional foundation for a collaborative ecosystem spanning artificial intelligence, robotics, Physical AI, engineering knowledge, research, software implementation, and technical standards.
 
-The Foundation is concerned with *why* the ecosystem exists and *how* its participants should work together. It is not a replacement for the technical responsibilities of the other working groups and does not imply centralized ownership of their individual outputs.
+The Foundation focuses on **why the ecosystem exists and how it should be governed**. It does not replace the technical responsibilities of the Library, Workshop, Research, or Standards groups, nor the contributor coordination responsibilities of Guild.
 
-### Scope and Responsibilities
+### Responsibilities
 
-- Define and maintain the PAI-SG mission, vision, principles, and organizational identity.
-- Establish transparent governance guidance and responsibilities for participants.
-- Support openness, traceability, and evidence-based technical collaboration.
-- Clarify the distinction between public-facing materials and private engineering or operational records.
-- Coordinate long-term alignment among the six working groups without duplicating their mandates.
+- Define the mission, vision, and foundational principles of the Statera ecosystem.
+- Establish high-level governance guidance, organizational roles, and participation principles.
+- Support transparency, responsible collaboration, and continuity of the working-group structure.
+- Maintain a coherent relationship between Statera as the source knowledge and engineering organization and Physical AI Spider Grid (PAI-SG) as a related public-facing initiative.
 
-### Relationship to Statera
+### Working Group Network
 
-PAI-SG is a Physical AI-focused ecosystem built alongside the Statera working-group structure. **[Statera-Foundation](https://github.com/Statera-Foundation)** is the corresponding Statera organization. Statera's original materials remain under their respective source-of-truth repositories; PAI-SG publications and synchronized copies should preserve provenance, licensing, and appropriate access controls. Public profiles do not authorize publication of private records.
+The six groups are complementary functions rather than a strict hierarchy.
 
-### Working Groups
+| Working Group | Role | GitHub |
+| --- | --- | --- |
+| **Foundation** (this group) | Mission, principles, and governance | [Statera-Foundation](https://github.com/Statera-Foundation) |
+| **Library** | Structured knowledge, technical manuscripts, and publication | [Statera-Library](https://github.com/Statera-Library) |
+| **Workshop** | Reproducible implementations, code, and algorithm testing | [Statera-Workshop](https://github.com/Statera-Workshop) |
+| **Guild** | Contributor coordination, roles, and evidence-based contribution records | [Statera-Guild](https://github.com/Statera-Guild) |
+| **Research** | Technical hypotheses, experiments, and validation | [Statera-Research](https://github.com/Statera-Research) |
+| **Standards** | Shared specifications, schemas, interfaces, and interoperability | [Statera-Standards](https://github.com/Statera-Standards) |
 
-The six PAI-SG organizations have complementary responsibilities:
+### Related PAI-SG Organization
 
-| Working Group | Role |
-| --- | --- |
-| **[PAI-SG-Foundation](https://github.com/PAI-SG-Foundation)** | Foundational principles, mission, governance, and ecosystem direction. |
-| **[PAI-SG-Library](https://github.com/PAI-SG-Library)** | Structured technical knowledge, educational materials, and publications. |
-| **[PAI-SG-Workshop](https://github.com/PAI-SG-Workshop)** | Executable algorithms, software implementations, reproducible experiments, and tests. |
-| **[PAI-SG-Guild](https://github.com/PAI-SG-Guild)** | Contributor collaboration, domain roles, responsibilities, and evidence-backed contribution records. |
-| **[PAI-SG-Research](https://github.com/PAI-SG-Research)** | Research questions, hypotheses, experiments, benchmarks, and technical validation. |
-| **[PAI-SG-Standards](https://github.com/PAI-SG-Standards)** | Shared specifications, knowledge graph conventions, data schemas, interfaces, and interoperability. |
+[PAI-SG-Foundation](https://github.com/PAI-SG-Foundation) is the corresponding organization in the Physical AI Spider Grid network. Statera-managed source assets and PAI-SG public materials have distinct publication and synchronization policies; public visibility does not imply that internal engineering material is available for redistribution.
 
-### Statera Counterparts
+## 한국어
 
-[Statera-Foundation](https://github.com/Statera-Foundation) · [Statera-Library](https://github.com/Statera-Library) · [Statera-Workshop](https://github.com/Statera-Workshop) · [Statera-Guild](https://github.com/Statera-Guild) · [Statera-Research](https://github.com/Statera-Research) · [Statera-Standards](https://github.com/Statera-Standards)
+### Statera Foundation 소개
 
----
+Statera Foundation은 Statera Working Group의 미션, 설립 원칙, 정체성, 장기 거버넌스 방향을 정의하고 관리하는 조직입니다. 인공지능, 로보틱스, 피지컬 AI(Physical AI), 공학 지식, 연구, 소프트웨어 구현 및 기술 표준을 아우르는 협력 생태계의 공통 기반을 제공합니다.
 
-## 한국어 (Korean)
+Foundation은 **생태계가 왜 존재하며 어떤 원칙으로 운영되어야 하는가**를 담당합니다. Library, Workshop, Research, Standards의 기술적 역할이나 Guild의 기여자 협업 기능을 대신하지 않습니다.
 
-### PAI-SG Foundation 소개
+### 주요 역할
 
-**PAI-SG Foundation**은 **Physical AI Spider Grid(PAI-SG)**의 설립 목적, 기본 원칙, 거버넌스 및 장기적 방향을 정의하는 기반 워킹그룹입니다. 지식, 소프트웨어 구현, 연구, 표준화, 참여자 협업을 담당하는 각 조직이 공통된 방향에서 협력할 수 있도록 원칙과 운영 기준을 제공합니다.
+- Statera 생태계의 미션, 비전 및 기본 원칙 정의
+- 최상위 거버넌스 방향, 조직별 역할 및 참여 원칙 정립
+- 투명성, 책임 있는 협업 및 Working Group 운영의 연속성 지원
+- 원본 지식·공학 자산을 관리하는 Statera와 관련 공개 프로젝트인 Physical AI Spider Grid(PAI-SG) 사이의 관계 정립
 
-Foundation은 생태계가 **왜 존재하며 어떤 원칙에 따라 운영되는가**를 다룹니다. 다른 워킹그룹의 기술적 책임을 대체하거나 개별 산출물의 소유권을 일괄적으로 주장하는 조직은 아닙니다.
+### 6개 Working Group 소개 및 연결
 
-### 주요 역할과 책임
+6개 조직은 엄격한 상하 관계가 아니라 서로 보완적인 기능별 조직입니다.
 
-- PAI-SG의 미션, 비전, 기본 원칙 및 조직 정체성 정의와 유지 관리
-- 참여자의 권리, 책임, 협력 절차에 관한 거버넌스 지침 정립
-- 개방성, 추적 가능성, 증거 기반 기술 협업 원칙 지원
-- 공개 소개 자료와 비공개 설계·운영 자료의 구분 및 접근 원칙 명확화
-- 여섯 워킹그룹의 역할을 존중하면서 생태계의 장기적 방향 조율
+| Working Group | 주요 역할 | GitHub |
+| --- | --- | --- |
+| **Foundation** (현재 조직) | 미션, 기본 원칙 및 거버넌스 | [Statera-Foundation](https://github.com/Statera-Foundation) |
+| **Library** | 체계적 기술 지식, 원고 및 출판 | [Statera-Library](https://github.com/Statera-Library) |
+| **Workshop** | 재현 가능한 구현, 코드 및 알고리즘 시험 | [Statera-Workshop](https://github.com/Statera-Workshop) |
+| **Guild** | 기여자 협업, 역할 및 증거 기반 기여 기록 | [Statera-Guild](https://github.com/Statera-Guild) |
+| **Research** | 기술 가설, 실험 및 검증 | [Statera-Research](https://github.com/Statera-Research) |
+| **Standards** | 공통 기술 규격, 스키마, 인터페이스 및 상호운용성 | [Statera-Standards](https://github.com/Statera-Standards) |
 
-### Statera와의 관계
+### 연계 PAI-SG Organization
 
-PAI-SG는 Statera 워킹그룹 구조와 연계하여 Physical AI를 중심으로 발전시키는 생태계입니다. 대응 조직은 **[Statera-Foundation](https://github.com/Statera-Foundation)**입니다. Statera의 원본 자료는 각 원본 저장소에서 관리하며, PAI-SG의 공개 자료와 동기화 사본에는 출처, 라이선스 및 접근 권한 원칙을 적용합니다. 공개 소개 페이지를 만들었다는 이유로 비공개 기술 자료가 공개되는 것은 아닙니다.
-
-### 6개 워킹그룹 소개
-
-| 워킹그룹 | 주요 역할 |
-| --- | --- |
-| **[PAI-SG-Foundation](https://github.com/PAI-SG-Foundation)** | 설립 원칙, 미션, 거버넌스 및 생태계의 장기적 방향 관리 |
-| **[PAI-SG-Library](https://github.com/PAI-SG-Library)** | 기술 지식의 구조화, 교육 자료 및 기술 원고의 관리와 출판 |
-| **[PAI-SG-Workshop](https://github.com/PAI-SG-Workshop)** | 알고리즘 및 소프트웨어 구현, 재현 가능한 실험과 검증 |
-| **[PAI-SG-Guild](https://github.com/PAI-SG-Guild)** | 참여자 협업, 도메인별 역할과 책임, 증거 기반 기여 기록 |
-| **[PAI-SG-Research](https://github.com/PAI-SG-Research)** | 연구 가설, 실험 설계, 벤치마크 및 기술적 타당성 검증 |
-| **[PAI-SG-Standards](https://github.com/PAI-SG-Standards)** | 공통 기술 규격, 지식 그래프, 데이터 스키마, 인터페이스 및 상호운용성 |
-
-### Statera 대응 워킹그룹
-
-[Statera-Foundation](https://github.com/Statera-Foundation) · [Statera-Library](https://github.com/Statera-Library) · [Statera-Workshop](https://github.com/Statera-Workshop) · [Statera-Guild](https://github.com/Statera-Guild) · [Statera-Research](https://github.com/Statera-Research) · [Statera-Standards](https://github.com/Statera-Standards)
+[PAI-SG-Foundation](https://github.com/PAI-SG-Foundation)은 Physical AI Spider Grid 네트워크에서 대응하는 조직입니다. Statera의 원본 관리 자산과 PAI-SG의 공개 자료는 게시 및 동기화 정책을 구분합니다. 공개 Repository가 존재한다는 사실이 내부 공학 자료의 재배포 허가를 의미하지는 않습니다.
 
 ---
 
